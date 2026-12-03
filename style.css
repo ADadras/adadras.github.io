@@ -101,3 +101,12 @@ h3 a:hover { color:var(--violet) }
 }
 @media(min-width:611px){.portrait{grid-column:2;grid-row:1}.intro-copy{grid-column:1;grid-row:1}}
 @media(max-width:355px){.portrait{float:none;width:52%;margin:0 0 18px}.anim-toggle{margin-left:0}}
+
+/* Black Iris */
+:root { --bg:#14131f; --chrome:#2d293f; --ink:#faf7ff; --text:#e9e5f3; --quiet:#c4bfd4; --violet:#cdc4ff; --mint:#c0bbff; --rule:#645b76 }
+body { background:#171521 url(desktop.png) repeat }
+.window { border-color:#9187a7 #484057 #484057 #817692 }
+.titlebar { background:#494065; color:#faf7ff }
+.navbar,.navlist,.footer,.portrait { background:var(--chrome); border-color:var(--rule) }
+.navbar summary:hover,.navbar details[open] summary,.navlist a:hover { background:#504666 }
+a:hover { color:#eeeaff }
