@@ -13,13 +13,6 @@
   font-weight: 700;
   font-display: swap;
 }
-@font-face {
-  font-family: "Latin Modern Roman";
-  src: url("lmroman10-italic.otf") format("opentype");
-  font-style: italic;
-  font-weight: 400;
-  font-display: swap;
-}
 html[data-type="latex"] {
   --latex: "Latin Modern Roman", "Times New Roman", serif;
 }
@@ -27,10 +20,5 @@ html[data-type="latex"] body {
   font-family: var(--latex);
   font-size: 1.12rem;
 }
-html[data-type="latex"] :is(h1, h2, h3) {
-  font-family: var(--latex);
-  font-weight: 700;
-  line-height: 1.12;
-  letter-spacing: -.025em;
-}
+html[data-type="latex"] :is(em, i, cite) { font-style: normal }
 html[data-type="latex"] .abstract p { font-family: var(--latex) }
