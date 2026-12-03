@@ -2,7 +2,7 @@
 
 <html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Armin Dadras | Computer vision &amp; philosophy</title><meta content="Armin Dadras on computer vision, photographic composition, medical imaging, and the philosophy of science." name="description"/>
-<link href="globe.png" rel="icon"/><link href="style.css" rel="stylesheet"/><script defer="" src="site.js"></script><link href="palette.css" rel="stylesheet"/><style>
+<link href="globe.png" rel="icon"/><link href="style.css?v=research-1" rel="stylesheet"/><script defer="" src="site.js?v=research-1"></script><link href="palette.css" rel="stylesheet"/><style>
  :root{--bg:#20192b;--chrome:#392c49;--ink:#f2eaf9;--text:#f2eaf9;--quiet:#c9b8d5;--violet:#d8b7f1;--mint:#d8b7f1;--rule:#79648b}
  body{background-color:#20192b;background-image:repeating-linear-gradient(135deg,transparent 0 3px,#392c49 3px 4px)}
  .titlebar{background:#5c4378;color:#f2eaf9}
@@ -13,10 +13,10 @@
  </style></head>
 <body id="top"><a class="skip" href="#main">Skip to content</a><div class="window">
 <header><div class="titlebar"><img alt="" class="pixel" height="24" src="globe.png" width="24"/><a href="index.html">adadras.github.io</a><span aria-hidden="true" class="rule"></span></div>
-<nav aria-label="Main navigation" class="navbar"><details><summary>Computer vision</summary><div class="navlist"><a href="medical.html">Medical imaging</a><a href="composition.html">Image composition</a><a href="misc.html">Miscellaneous</a></div></details><details><summary>PhD thesis</summary><div class="navlist"><a href="thesis.html">Vagueness in image composition</a><a href="visuality.html">Visuality</a></div></details><details><summary>Philosophy</summary><div class="navlist"><a href="ai.html">AI is science</a><a href="philosophy.html">What is philosophy?</a><a href="bataille.html">Georges Bataille</a></div></details><span aria-disabled="true" class="other">Other</span><a class="navpub" href="index.html#publications">Publications</a></nav></header>
+<nav aria-label="Main navigation" class="navbar"><details><summary>Computer vision</summary><div class="navlist research-menu"><div class="research-menu-category"><a href="composition.html">Image composition</a><details class="research-menu-papers"><summary aria-label="Papers in Image composition">Papers</summary><div class="paper-jumps"><a href="composition.html#ku-pcpe">Label-conditioned visual evidence</a><a href="composition.html#vfcnet">Saliency and gradient vector flow</a><a href="composition.html#rule-of-thirds">Rule-of-thirds detection</a></div></details></div><div class="research-menu-category"><a href="medical.html">Medical imaging</a><details class="research-menu-papers"><summary aria-label="Papers in Medical imaging">Papers</summary><div class="paper-jumps"><a href="medical.html#ssrb">Multi-hypothesis segmentation</a><a href="medical.html#glottis-failures">Glottis segmentation failures</a><a href="medical.html#lung-lobes">Pulmonary lobe segmentation</a><a href="medical.html#glottis-3d">3D networks for glottis segmentation</a><a href="medical.html#silent-failures">Silent failures in lung lesion segmentation</a><a href="medical.html#federated-quality">Quality monitoring of federated segmentation</a></div></details></div><div class="research-menu-category"><a href="misc.html">Miscellaneous</a><details class="research-menu-papers"><summary aria-label="Papers in Miscellaneous">Papers</summary><div class="paper-jumps"><a href="misc.html#persist">PERSIST</a><a href="misc.html#dgme-t">DGME-T</a><a href="misc.html#camera-movement">Camera movement in historical footage</a></div></details></div></div></details><details><summary>PhD thesis</summary><div class="navlist"><a href="thesis.html">Vagueness in image composition</a><a href="visuality.html">Visuality</a></div></details><details><summary>Philosophy</summary><div class="navlist"><a href="ai.html">AI is science</a><a href="philosophy.html">What is philosophy?</a><a href="bataille.html">Georges Bataille</a></div></details><span aria-disabled="true" class="other">Other</span><a class="navpub" href="index.html#publications">Publications</a></nav></header>
 <main id="main"><nav aria-label="Purple palette previews" class="palette-options"><a href="index.html">Original</a><a href="mulberry.html">Mulberry</a><a aria-current="page" href="amethyst.html">Amethyst</a><a href="black-iris.html">Black iris</a></nav><section aria-labelledby="name" class="intro">
 <figure class="portrait"><figcaption class="picbar"><span aria-hidden="true" class="sprite"></span>portrait.jpg</figcaption><img alt="Armin Dadras seated among pale sculptures against a stone wall." height="1280" src="portrait.jpg" style="height:auto" width="960"/></figure>
-<div class="intro-copy"><h1 id="name">Hello world</h1>
+<div class="intro-copy"><h1 id="name">Hello World!</h1>
 <div class="prose"><p>My name is <strong>Armin Dadras</strong>. I’m a PhD student at <a href="https://cvl.tuwien.ac.at/">TU Wien’s Computer Vision Lab</a> and a researcher at <a href="https://icmt.ustp.at/en/team/armin-dadras">ICMT, USTP</a>. My <a href="thesis.html">doctoral thesis</a> is about vagueness in machine learning of image composition. I’m most interested in generalisability in computer vision. Under which conditions can we claim to have solved a problem, particularly in difficult cases?</p>
 <p>This question ran through my work in medical imaging, where I studied failure cases in segmentation. Today I’m working towards a more general idea of <a href="visuality.html">visuality</a>.</p>
 <p>I like to see myself as a <em>professional overthinker.</em> In my spare time I put my degree in philosophy to work discussing epistemological questions about AI and science (which, I claim, are the same thing). I also have a soft spot for Georges Bataille.</p>
@@ -27,17 +27,89 @@
 <div class="links"><details class="abstract"><summary>Summary</summary><p>Two annotators can draw different, defensible boundaries around the same structure. Can a model learn that range when it sees only one annotation per training image? We train it to propose several masks, then test how well they cover independently drawn annotations.</p></details> <a href="https://arxiv.org/abs/2610.41069">arXiv</a> <a href="https://arxiv.org/pdf/2610.41069">PDF</a> <a href="https://wacv.thecvf.com/Conferences/2027/AcceptedPapers">WACV</a></div></div></article><article class="pub" id="flow"><a aria-label="Read Semantically Stable Image Composition Analysis via Saliency and Gradient Vector Flow Fusion" class="preview" href="https://arxiv.org/abs/2604.16500" title="Illustrative preview"><img alt="Illustrated landscape with a vector field drawn towards its contours." data-gif="flow.gif" data-still="flow.png" height="240" src="flow.png" style="height:auto" width="400"/></a><div><span class="venue">ICPR 2026 · First author</span><h3><a href="https://arxiv.org/abs/2604.16500">Semantically Stable Image Composition Analysis via Saliency and Gradient Vector Flow Fusion</a></h3><p class="authors"><strong>Armin Dadras</strong>, Robert Sablatnig, Franziska Proksa, Markus Seidl</p>
 <div class="links"><details class="abstract"><summary>Summary</summary><p>Photographs of very different subjects can share a composition. VFCNet combines saliency and edges in a vector field to describe how attention and geometric structure are arranged across the frame.</p></details> <a href="https://arxiv.org/abs/2604.16500">arXiv</a> <a href="https://arxiv.org/pdf/2604.16500">PDF</a> <a href="https://doi.org/10.1007/978-3-032-31666-0_35">Publisher</a> <a href="https://github.com/ADadras/VFCNet">Code</a></div></div></article><article class="pub" id="glottis"><a aria-label="Read Deep Learning-Based Detection of Glottis Segmentation Failures" class="preview" href="https://doi.org/10.3390/bioengineering11050443" title="Illustrative preview"><img alt="Illustrated glottis with reference and displaced candidate contours." data-gif="glottis.gif" data-still="glottis.png" height="240" src="glottis.png" style="height:auto" width="400"/></a><div><span class="venue">Bioengineering · 2024 · First author</span><h3><a href="https://doi.org/10.3390/bioengineering11050443">Deep Learning-Based Detection of Glottis Segmentation Failures</a></h3><p class="authors"><strong>Armin A. Dadras</strong>, Philipp Aichinger</p>
 <div class="links"><details class="abstract"><summary>Summary</summary><p>High-speed recordings of the vocal folds produce thousands of frames to segment and check. We estimate the quality of an individual glottis mask to identify frames that need another look.</p></details> <a href="https://doi.org/10.3390/bioengineering11050443">Article</a> <a href="https://www.mdpi.com/2306-5354/11/5/443/pdf">PDF</a> <a href="https://github.com/ADadras/GlottisSegPerturbation">Code</a> <a href="https://pubmed.ncbi.nlm.nih.gov/38790311/">PubMed</a></div></div></article></section><section class="pubs" id="all-publications"><div class="sectionhead"><h2>All publications</h2></div>
-<article style="padding:16px 0;border-bottom:1px dotted var(--rule)"><span class="venue">2026 · First author</span><h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=qTHFQQwAAAAJ&amp;citation_for_view=qTHFQQwAAAAJ%3A5nxA0vEk-isC">Grounding Image Composition with Label-Conditioned Visual Evidence</a></h3><p class="authors"><strong>A Dadras</strong>, T Lin, R Sablatnig, F Proksa, M Seidl</p></article>
-<article style="padding:16px 0;border-bottom:1px dotted var(--rule)"><span class="venue">2026</span><h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=qTHFQQwAAAAJ&amp;citation_for_view=qTHFQQwAAAAJ%3A0EnyYjriUFMC">PERSIST: Persistent-State Discrimination for Shot Boundary Detection</a></h3><p class="authors">T Lin, C Stippel, <strong>A Dadras</strong>, J Zenzmaier, F Kleber, W Aigner, R Sablatnig</p></article>
-<article style="padding:16px 0;border-bottom:1px dotted var(--rule)"><span class="venue">2026 · First author</span><h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=qTHFQQwAAAAJ&amp;citation_for_view=qTHFQQwAAAAJ%3AhqOjcs7Dif8C">Semantically Stable Image Composition Analysis via Saliency and Gradient Vector Flow Fusion</a></h3><p class="authors"><strong>A Dadras</strong>, R Sablatnig, F Proksa, M Seidl</p></article>
-<article style="padding:16px 0;border-bottom:1px dotted var(--rule)"><span class="venue">2026 · First author</span><h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=qTHFQQwAAAAJ&amp;citation_for_view=qTHFQQwAAAAJ%3A8k81kl-MbHgC">Single-Annotation, Multi-Hypothesis Segmentation with Semantic-Spatial Residual Banks</a></h3><p class="authors"><strong>A Dadras</strong>, R Sablatnig, F Proksa, M Seidl</p></article>
-<article style="padding:16px 0;border-bottom:1px dotted var(--rule)"><span class="venue">2025</span><h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=qTHFQQwAAAAJ&amp;citation_for_view=qTHFQQwAAAAJ%3AUebtZRa9Y70C">Camera Movement Classification in Historical Footage: A Comparative Study of Deep Video Models</a></h3><p class="authors">T Lin, <strong>A Dadras</strong>, F Kleber, R Sablatnig</p></article>
-<article style="padding:16px 0;border-bottom:1px dotted var(--rule)"><span class="venue">2025</span><h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=qTHFQQwAAAAJ&amp;citation_for_view=qTHFQQwAAAAJ%3A_FxGoFyzp5QC">DGME-T: Directional Grid Motion Encoding for Transformer-Based Historical Camera Movement Classification</a></h3><p class="authors">T Lin, <strong>A Dadras</strong>, F Kleber, R Sablatnig</p></article>
-<article style="padding:16px 0;border-bottom:1px dotted var(--rule)"><span class="venue">2025 · First author</span><h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=qTHFQQwAAAAJ&amp;citation_for_view=qTHFQQwAAAAJ%3ALkGwnXOMwfcC">Rule-of-thirds detection with interpretable geometric features</a></h3><p class="authors"><strong>A Dadras</strong>, T Lin, R Sablatnig, M Seidl</p></article>
-<article style="padding:16px 0;border-bottom:1px dotted var(--rule)"><span class="venue">2024 · First author</span><h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=qTHFQQwAAAAJ&amp;citation_for_view=qTHFQQwAAAAJ%3AeQOLeE2rZwMC">Deep learning-based detection of glottis segmentation failures</a></h3><p class="authors"><strong>AA Dadras</strong>, P Aichinger</p></article>
-<article style="padding:16px 0;border-bottom:1px dotted var(--rule)"><span class="venue">2023 · First author</span><h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=qTHFQQwAAAAJ&amp;citation_for_view=qTHFQQwAAAAJ%3AYsMSGLbcyi4C">Lightweight Techniques to Improve Generalization and Robustness of U-Net Based Networks for Pulmonary Lobe Segmentation</a></h3><p class="authors"><strong>AA Dadras</strong>, A Jaziri, E Frodl, TJ Vogl, J Dietz, AM Bucher</p></article>
-<article style="padding:16px 0;border-bottom:1px dotted var(--rule)"><span class="venue">2023 · First author</span><h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=qTHFQQwAAAAJ&amp;citation_for_view=qTHFQQwAAAAJ%3AW7OEmFMy1HYC">Performance Evaluation of 3D Neural Networks Applied to High-Speed Videos for Glottis Segmentation in Difficult Cases</a></h3><p class="authors"><strong>A Dadras</strong>, P Aichinger</p></article>
-<article style="padding:16px 0;border-bottom:1px dotted var(--rule)"><span class="venue">2022</span><h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=qTHFQQwAAAAJ&amp;citation_for_view=qTHFQQwAAAAJ%3ATyk-4Ss8FVUC">Distance-based detection of out-of-distribution silent failures for covid-19 lung lesion segmentation</a></h3><p class="authors">C González, K Gotkowski, M Fuchs, A Bucher, <strong>A Dadras</strong>, R Fischbach, et al.</p></article>
-<article style="padding:16px 0;border-bottom:1px dotted var(--rule)"><span class="venue">2022</span><h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=qTHFQQwAAAAJ&amp;citation_for_view=qTHFQQwAAAAJ%3AIjCSPb-OGe4C">Quality monitoring of federated Covid-19 lesion segmentation</a></h3><p class="authors">C González, CL Harder, A Ranem, R Fischbach, IJ Kaltenborn, <strong>A Dadras</strong>, et al.</p></article></section></main>
+<article class="paper-entry" id="ku-pcpe">
+  <p class="venue">WACV 2027 · First author</p>
+  <h3><a href="https://arxiv.org/abs/2610.41080">Grounding Image Composition with Label-Conditioned Visual Evidence</a></h3>
+  <p class="authors"><strong>Armin Dadras</strong>, Tingyu Lin, Robert Sablatnig, Franziska Proksa, Markus Seidl</p>
+  <ul class="paper-tags" aria-label="Topics"><li>Image composition</li><li>Visual grounding</li><li>Dataset</li></ul>
+  <div class="links"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=qTHFQQwAAAAJ&amp;citation_for_view=qTHFQQwAAAAJ%3A5nxA0vEk-isC">Scholar</a></div>
+</article>
+<article class="paper-entry" id="ssrb">
+  <p class="venue">WACV 2027 · First author</p>
+  <h3><a href="https://arxiv.org/abs/2610.41069">Single-Annotation, Multi-Hypothesis Segmentation with Semantic-Spatial Residual Banks</a></h3>
+  <p class="authors"><strong>Armin Dadras</strong>, Robert Sablatnig, Franziska Proksa, Markus Seidl</p>
+  <ul class="paper-tags" aria-label="Topics"><li>Segmentation</li><li>Annotation ambiguity</li><li>Medical imaging</li></ul>
+  <div class="links"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=qTHFQQwAAAAJ&amp;citation_for_view=qTHFQQwAAAAJ%3A8k81kl-MbHgC">Scholar</a></div>
+</article>
+<article class="paper-entry" id="vfcnet">
+  <p class="venue">ICPR 2026 · First author</p>
+  <h3><a href="https://doi.org/10.1007/978-3-032-31666-0_35">Semantically Stable Image Composition Analysis via Saliency and Gradient Vector Flow Fusion</a></h3>
+  <p class="authors"><strong>Armin Dadras</strong>, Robert Sablatnig, Franziska Proksa, Markus Seidl</p>
+  <ul class="paper-tags" aria-label="Topics"><li>Image composition</li><li>Saliency</li><li>Gradient vector flow</li></ul>
+  <div class="links"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=qTHFQQwAAAAJ&amp;citation_for_view=qTHFQQwAAAAJ%3AhqOjcs7Dif8C">Scholar</a></div>
+</article>
+<article class="paper-entry" id="persist">
+  <p class="venue">BMVC 2026</p>
+  <h3><a href="https://www.bmva.org/bmvc/2026/proceedings/papers/paper_01256.html">PERSIST: Persistent-State Discrimination for Shot Boundary Detection</a></h3>
+  <p class="authors">Tingyu Lin, Christian Stippel, <strong>Armin Dadras</strong>, Jakob Zenzmaier, Florian Kleber, Wolfgang Aigner, Robert Sablatnig</p>
+  <ul class="paper-tags" aria-label="Topics"><li>Shot boundaries</li><li>Video analysis</li></ul>
+  <div class="links"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=qTHFQQwAAAAJ&amp;citation_for_view=qTHFQQwAAAAJ%3A0EnyYjriUFMC">Scholar</a></div>
+</article>
+<article class="paper-entry" id="rule-of-thirds">
+  <p class="venue">SUMAC at ACM Multimedia 2025 · First author</p>
+  <h3><a href="https://doi.org/10.1145/3746273.3760202">Rule-of-thirds detection with interpretable geometric features</a></h3>
+  <p class="authors"><strong>Armin Dadras</strong>, Tingyu Lin, Robert Sablatnig, Markus Seidl</p>
+  <ul class="paper-tags" aria-label="Topics"><li>Image composition</li><li>Rule of thirds</li><li>Geometry</li></ul>
+  <div class="links"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=qTHFQQwAAAAJ&amp;citation_for_view=qTHFQQwAAAAJ%3ALkGwnXOMwfcC">Scholar</a></div>
+</article>
+<article class="paper-entry" id="dgme-t">
+  <p class="venue">SUMAC at ACM Multimedia 2025</p>
+  <h3><a href="https://doi.org/10.1145/3746273.3760209">DGME-T: Directional Grid Motion Encoding for Transformer-Based Historical Camera Movement Classification</a></h3>
+  <p class="authors">Tingyu Lin, <strong>Armin Dadras</strong>, Florian Kleber, Robert Sablatnig</p>
+  <ul class="paper-tags" aria-label="Topics"><li>Historical film</li><li>Camera movement</li></ul>
+  <div class="links"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=qTHFQQwAAAAJ&amp;citation_for_view=qTHFQQwAAAAJ%3A_FxGoFyzp5QC">Scholar</a></div>
+</article>
+<article class="paper-entry" id="camera-movement">
+  <p class="venue">AIRoV 2025 · Applied Vision</p>
+  <h3><a href="https://arxiv.org/abs/2510.14713">Camera Movement Classification in Historical Footage: A Comparative Study of Deep Video Models</a></h3>
+  <p class="authors">Tingyu Lin, <strong>Armin Dadras</strong>, Florian Kleber, Robert Sablatnig</p>
+  <ul class="paper-tags" aria-label="Topics"><li>Historical film</li><li>Camera movement</li><li>Benchmark</li></ul>
+  <div class="links"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=qTHFQQwAAAAJ&amp;citation_for_view=qTHFQQwAAAAJ%3AUebtZRa9Y70C">Scholar</a></div>
+</article>
+<article class="paper-entry" id="glottis-failures">
+  <p class="venue">Bioengineering · 2024 · First author</p>
+  <h3><a href="https://doi.org/10.3390/bioengineering11050443">Deep Learning-Based Detection of Glottis Segmentation Failures</a></h3>
+  <p class="authors"><strong>Armin A. Dadras</strong>, Philipp Aichinger</p>
+  <ul class="paper-tags" aria-label="Topics"><li>Glottis</li><li>Segmentation</li><li>Failure detection</li></ul>
+  <div class="links"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=qTHFQQwAAAAJ&amp;citation_for_view=qTHFQQwAAAAJ%3AeQOLeE2rZwMC">Scholar</a></div>
+</article>
+<article class="paper-entry" id="lung-lobes">
+  <p class="venue">Bioengineering · 2024 · Co-first author</p>
+  <h3><a href="https://doi.org/10.3390/bioengineering11010021">Lightweight Techniques to Improve Generalization and Robustness of U-Net Based Networks for Pulmonary Lobe Segmentation</a></h3>
+  <p class="authors"><strong>Armin A. Dadras</strong>, Achref Jaziri, Eric Frodl, Thomas J. Vogl, Julia Dietz, Andreas M. Bucher</p>
+  <ul class="paper-tags" aria-label="Topics"><li>Chest CT</li><li>Segmentation</li><li>Generalisability</li></ul>
+  <div class="links"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=qTHFQQwAAAAJ&amp;citation_for_view=qTHFQQwAAAAJ%3AYsMSGLbcyi4C">Scholar</a></div>
+</article>
+<article class="paper-entry" id="glottis-3d">
+  <p class="venue">MAVEBA 2023 · First author</p>
+  <h3><a href="https://media.fupress.com/files/pdf/24/13649/38314#page=88">Performance Evaluation of 3D Neural Networks Applied to High-Speed Videos for Glottis Segmentation in Difficult Cases</a></h3>
+  <p class="authors"><strong>Armin A. Dadras</strong>, Philipp Aichinger</p>
+  <ul class="paper-tags" aria-label="Topics"><li>Glottis</li><li>High-speed video</li><li>Segmentation</li></ul>
+  <div class="links"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=qTHFQQwAAAAJ&amp;citation_for_view=qTHFQQwAAAAJ%3AW7OEmFMy1HYC">Scholar</a></div>
+</article>
+<article class="paper-entry" id="silent-failures">
+  <p class="venue">Medical Image Analysis · 2022</p>
+  <h3><a href="https://doi.org/10.1016/j.media.2022.102596">Distance-based detection of out-of-distribution silent failures for covid-19 lung lesion segmentation</a></h3>
+  <p class="authors">Camila González, Karol Gotkowski, Moritz Fuchs, Andreas Bucher, <strong>Armin Dadras</strong>, Ricarda Fischbach, Isabel Jasmin Kaltenborn, Anirban Mukhopadhyay</p>
+  <ul class="paper-tags" aria-label="Topics"><li>Chest CT</li><li>Distribution shift</li><li>Failure detection</li></ul>
+  <div class="links"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=qTHFQQwAAAAJ&amp;citation_for_view=qTHFQQwAAAAJ%3ATyk-4Ss8FVUC">Scholar</a></div>
+</article>
+<article class="paper-entry" id="federated-quality">
+  <p class="venue">BVM 2022</p>
+  <h3><a href="https://doi.org/10.1007/978-3-658-36932-3_8">Quality monitoring of federated Covid-19 lesion segmentation</a></h3>
+  <p class="authors">Camila González, Christian L. Harder, Amin Ranem, Ricarda Fischbach, Isabel J. Kaltenborn, <strong>Armin Dadras</strong>, Andreas M. Bucher, Anirban Mukhopadhyay</p>
+  <ul class="paper-tags" aria-label="Topics"><li>Chest CT</li><li>Federated learning</li><li>Quality monitoring</li></ul>
+  <div class="links"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;user=qTHFQQwAAAAJ&amp;citation_for_view=qTHFQQwAAAAJ%3AIjCSPb-OGe4C">Scholar</a></div>
+</article></section></main>
 <footer class="footer"><span>Armin Dadras</span><a href="mailto:armin.dadras@ustp.at">Email</a><a href="#top">Back to top</a></footer>
 </div></body></html>

@@ -1,4 +1,4 @@
-const menus = [...document.querySelectorAll('.navbar details')];
+const menus = [...document.querySelectorAll('.navbar > details')];
 for (const menu of menus) {
   menu.addEventListener('toggle', () => {
     if (menu.open) for (const other of menus) if (other !== menu) other.open = false;
@@ -10,7 +10,12 @@ document.addEventListener('click', event => {
 document.addEventListener('keydown', event => {
   if (event.key !== 'Escape') return;
   const open = menus.find(menu => menu.open);
-  if (open) { open.open = false; open.querySelector('summary').focus(); }
+  if (open) {
+    const group = event.target.closest('.research-menu-papers[open]');
+    const disclosure = group || open;
+    disclosure.open = false;
+    disclosure.querySelector('summary').focus();
+  }
 });
 const toggle = document.querySelector('.anim-toggle');
 if (toggle) {
