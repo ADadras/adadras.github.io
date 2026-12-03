@@ -118,7 +118,7 @@ a:hover { color:#eeeaff }
 }
 .research-menu-category {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) max-content;
+  grid-template-columns: minmax(0, 1fr) 96px;
   align-items: start;
 }
 .research-menu-category + .research-menu-category { border-top: 1px solid var(--rule) }
